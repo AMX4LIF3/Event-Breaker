@@ -1,0 +1,22 @@
+0x67
+ID : Chamber
+Path : C:\Users\User\Desktop\C++\3d shit\releases\mikset template\Assets\3D\cryingHeadTest.glb
+TranslationX : 0
+TranslationY : 0
+TranslationZ : -36.5
+RotationX : 0
+RotationY : 0
+RotationZ : 0
+ScaleX : 3
+ScaleY : 3
+ScaleZ : 3
+BakeModelTransformations : 1
+Roughness : 1
+Metallic : 0.28
+AO : 1
+BaseColor_R : 1
+BaseColor_G : 1
+BaseColor_B : 1
+BaseColor_W : 1
+Push : TriangleMesh
+0x69

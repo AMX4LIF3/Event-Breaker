@@ -1,0 +1,16 @@
+ Blender MTL File: 'Katana_jeans.blend'
+# Material Count: 1
+
+newmtl Jeans_katana
+Ns 225.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Bump textures\\katana_low_Normal.DefaultMaterial.png
+map_Kd textures\\katana_low_BaseColor.DefaultMaterial.png
+map_Ns textures\\katana_low_Roughness.DefaultMaterial.png
+refl textures\\katana_low_Metallic.DefaultMaterial.png

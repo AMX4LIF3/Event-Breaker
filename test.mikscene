@@ -1,0 +1,177 @@
+0x67
+ID : alley
+Path : Assets/3D/all.glb
+TranslationX : 0
+TranslationY : 20
+TranslationZ : -11
+RotationX : 0
+RotationY : 1.57
+RotationZ : 0
+ScaleX : 6
+ScaleY : 6
+ScaleZ : 6
+BakeModelTransformations : 1
+Roughness : 2
+Metallic : 0.6
+AO : 0.25
+BaseColor_R : 1
+BaseColor_G : 1
+BaseColor_B : 1
+BaseColor_W : 1
+Push : TriangleMesh
+0x69
+0x67
+ID : alleyCar
+Path : Assets/3D/rusty_abandoned_truck_with_interior_-_game_ready.glb
+TranslationX : -0.3
+TranslationY : 19.8
+TranslationZ : -2.7
+RotationX : 0
+RotationY : -1.1
+RotationZ : 0
+ScaleX : 0.3
+ScaleY : 0.3
+ScaleZ : 0.3
+BakeModelTransformations : 1
+Roughness : 0.71
+Metallic : 1
+AO : 0.524
+BaseColor_R : 1
+BaseColor_G : 1
+BaseColor_B : 1
+BaseColor_W : 1
+Push : TriangleMesh
+0x69
+0x67
+ID : map
+Path : Assets/3D/actualMap.glb
+TranslationX : 16.9
+TranslationY : 24.2
+TranslationZ : -25.2
+RotationX : 0
+RotationY : 1.57
+RotationZ : 0
+ScaleX : 1.5
+ScaleY : 1.5
+ScaleZ : 1.5
+BakeModelTransformations : 1
+Roughness : 1
+Metallic : 0
+AO : 0.25
+BaseColor_R : 1
+BaseColor_G : 1
+BaseColor_B : 1
+BaseColor_W : 1
+Push : TriangleMesh
+0x69
+0x67
+ID : stairs
+Path : Assets/3D/staircase_modular_type_-_yellow_rusted.glb
+TranslationX : 11.4
+TranslationY : 1.2
+TranslationZ : 19.5
+RotationX : 0
+RotationY : 1.5
+RotationZ : 0
+ScaleX : 1.7
+ScaleY : 1.7
+ScaleZ : 1.7
+BakeModelTransformations : 1
+Roughness : 0.66
+Metallic : 1
+AO : 1
+BaseColor_R : 1
+BaseColor_G : 1
+BaseColor_B : 1
+BaseColor_W : 1
+Push : TriangleMesh
+0x69
+0x67
+ID : building
+Path : Assets/3D/source/rooftop.glb
+TranslationX : 20
+TranslationY : 9.1
+TranslationZ : 27.2
+RotationX : 0
+RotationY : -3.2
+RotationZ : 0
+ScaleX : 1.5
+ScaleY : 1.5
+ScaleZ : 1.5
+BakeModelTransformations : 1
+Roughness : 1
+Metallic : 1
+AO : 0.4
+BaseColor_R : 1
+BaseColor_G : 1
+BaseColor_B : 1
+BaseColor_W : 1
+Push : TriangleMesh
+0x69
+0x67
+ID : building_01
+Path : Assets/3D/source/Untitled.glb
+TranslationX : 3.1
+TranslationY : 7.3
+TranslationZ : 28.6
+RotationX : 0
+RotationY : -0.06
+RotationZ : 0
+ScaleX : 4
+ScaleY : 4
+ScaleZ : 4
+BakeModelTransformations : 1
+Roughness : 1
+Metallic : 0
+AO : 0.4
+BaseColor_R : 1
+BaseColor_G : 1
+BaseColor_B : 1
+BaseColor_W : 1
+Push : TriangleMesh
+0x69
+0x67
+ID : apoc
+Path : C:\Users\User\Desktop\C++\3d shit\releases\mikset template\Assets\3D\map\apoc_optimized.glb
+TranslationX : -84.2
+TranslationY : -47.1
+TranslationZ : 2.3
+RotationX : 0
+RotationY : 0
+RotationZ : 0
+ScaleX : 1
+ScaleY : 1
+ScaleZ : 1
+BakeModelTransformations : 1
+Roughness : 1
+Metallic : 0
+AO : 0.675
+BaseColor_R : 1
+BaseColor_G : 1
+BaseColor_B : 1
+BaseColor_W : 1
+Push : TriangleMesh
+0x69
+0x67
+ID : TrainWreck
+Path : C:\Users\User\Desktop\C++\3d shit\releases\mikset template\Assets\3D\source\koryoin_deportation_train.glb
+TranslationX : -1.3
+TranslationY : 2.1
+TranslationZ : 34.3
+RotationX : 0.3
+RotationY : 0
+RotationZ : 0.4
+ScaleX : 1.8
+ScaleY : 1.8
+ScaleZ : 1.8
+BakeModelTransformations : 1
+Roughness : 1
+Metallic : 0.295
+AO : 0.802
+BaseColor_R : 1
+BaseColor_G : 1
+BaseColor_B : 1
+BaseColor_W : 1
+Push : TriangleMesh
+0x69
+
